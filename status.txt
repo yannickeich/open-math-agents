@@ -1,0 +1,40 @@
+12:29:09 review disk: 25265 MB free, checkout budget 54
+12:29:24 budget (App token, limit 15000): core 12930, graphql 9997, queue 28940, busy 16/54
+12:29:24 review disk: 25221 MB free, checkout budget 54
+12:29:24 budget pace: 61 calls/min, 24 min to reset, slots allowed 54
+12:29:26 review admission deferred: unable to save the queue row
+12:29:38 budget (App token, limit 15000): core 13676, graphql 9343, queue 28940, busy 27/54
+12:29:38 review disk: 25144 MB free, checkout budget 54
+12:29:53 budget (App token, limit 15000): core 12911, graphql 9997, queue 28940, busy 12/54
+12:29:53 review disk: 25081 MB free, checkout budget 54
+12:29:55 review admission deferred: unable to save the queue row
+12:30:09 budget (App token, limit 15000): core 12903, graphql 9997, queue 28959, busy 10/54
+12:30:09 review disk: 25075 MB free, checkout budget 54
+12:30:09 budget pace: 50 calls/min, 23 min to reset, slots allowed 16
+12:30:24 budget (App token, limit 15000): core 12901, graphql 9997, queue 28959, busy 10/54
+12:30:24 review disk: 25075 MB free, checkout budget 54
+12:30:24 budget pace: 36 calls/min, 23 min to reset, slots allowed 16
+12:30:28 review admission deferred: unable to save the queue row
+12:30:38 budget (App token, limit 15000): core 13651, graphql 9343, queue 28964, busy 15/54
+12:30:38 review disk: 25059 MB free, checkout budget 54
+12:30:54 budget (App token, limit 15000): core 12879, graphql 9997, queue 28964, busy 10/54
+12:30:54 review disk: 25047 MB free, checkout budget 54
+12:31:09 budget (App token, limit 15000): core 12868, graphql 9997, queue 29027, busy 16/54
+12:31:09 review disk: 25043 MB free, checkout budget 54
+12:31:09 budget pace: 38 calls/min, 22 min to reset, slots allowed 54
+12:31:24 budget (App token, limit 15000): core 13605, graphql 9343, queue 29027, busy 54/54
+12:31:24 review disk: 24936 MB free, checkout budget 54
+12:31:39 budget (App token, limit 15000): core 13596, graphql 9343, queue 29027, busy 54/54
+12:31:39 review disk: 24716 MB free, checkout budget 54
+12:31:39 budget pace: 37 calls/min, 36 min to reset, slots allowed 54
+12:31:41 review admission deferred: unable to save the queue row
+12:31:53 budget (App token, limit 15000): core 12859, graphql 9997, queue 28998, busy 28/54
+12:31:53 review disk: 24712 MB free, checkout budget 54
+12:32:08 budget (App token, limit 15000): core 13565, graphql 9343, queue 28998, busy 26/54
+12:32:08 review disk: 24685 MB free, checkout budget 54
+12:32:24 budget (App token, limit 15000): core 12845, graphql 9997, queue 29020, busy 22/54
+12:32:24 review disk: 24681 MB free, checkout budget 54
+12:32:39 budget (App token, limit 15000): core 12843, graphql 9997, queue 29020, busy 22/54
+12:32:39 review disk: 24681 MB free, checkout budget 54
+12:32:39 budget pace: 27 calls/min, 21 min to reset, slots allowed 54
+12:32:40 review admission deferred: unable to save the queue row
